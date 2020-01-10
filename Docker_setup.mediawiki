@@ -5,21 +5,64 @@ __TOC__
 = Docker set up =
 
 <div>
-Time estimated: 60 minutes, Time taken: 60 minutes<br>
-Date Started: 2020-01-09<br>
-Date Completed: 2020-01-09
+Time estimated: 60 minutes, Time taken: 120 minutes<br>
+Date Started: 2020-01-10<br>
+Date Completed: 2020-01-10
 </div>
 
 
-; Objective : 
-The objective of this journal
+; Objective 
+: 1. Install docker 
+: 2. Create a new image and container from the bcb420 Dockerfile
 
 == Progress ==
+; Install Docker 
+* Use Homebrew to install Docker Desktop for Mac 
+  $ brew cask install docker </code>
+* Check the version info by command <code> docker --version </code>
+  Docker version 19.03.5, build 633a0ea
+* Trying <code>docker run hello-world</code> to make sure I installed Docker correctly
+  Unable to find image 'hello-world:latest' locally
+  latest: Pulling from library/hello-world
+  1b930d010525: Pull complete
+  Digest: sha256:d1668a9a1f5b42ed3f46b70b9cb7c88fd8bdc8a2d73509bb0041cf436018fbf5
+  Status: Downloaded newer image for hello-world:latest
+
+  Hello from Docker!
+  This message shows that your installation appears to be working correctly.
+  ...
+
+; Create a new image and container
+* Download [[ BCB420 Dockerfile| https://github.com/bcb420-2020/General_Course_Info/blob/master/Dockerfile]] to BCB420 folder
+* Create a new image with Dockerfile by the following command. <code> . </code> must be included and it will take a bit long time.
+  docker build .
+* Check if the image installed correctly, execute <code> docker images </code>
+  REPOSITORY                   TAG                 IMAGE ID            CREATED             SIZE
+  bioconductor/release_core2   R3.6.0_Bioc3.9      e5eb471161f4        8 months ago        2.16GB
+* Create container by command <code>docker create --name 420_test -p 8787:8787 bioconductor/release_core2:R3.6.0_Bioc3.9</code>
+
+* Check if the container created correctly, execute <code> docker ps -a </code>
+  CONTAINER ID        IMAGE                                       COMMAND                  CREATED           
+  STATUS            PORTS                            NAMES
+  9ff93f82e487        bioconductor/release_core2:R3.6.0_Bioc3.9   "/init"                  17 seconds ago      
+  Created                                            420_test
+  14e9c1bfd51c        e5eb471161f4                                "/bin/sh -c 'install…"   38 minutes ago      
+  Exited (1) 15 minutes ago                          strange_rhodes
+  ab23b3dad3f6        hello-world                                 "/hello"                 About an hour ago   
+  Exited (0) About an hour ago                       vigorous_meninsky
 
 == Conclusion and outlook ==
+* Successfully installed Docker Desktop for Mac
+* Successfully created image by using BCB420 Dockerfile
+* Successfully created a new container
+
+; outlook
+: I tried to run the new container but got <code> Exited (1) </code> and the port can not be accessed. For the next step, I need to learn more about this.
 
 = Notes and References =
 
-<references/>
+1. A Docker tutorial for beginners https://docker-curriculum.com/
 
-[[Category:BCH420-2020_Journal]]
+
+2. Another tutorial for Docker https://juejin.im/entry/5b19e350e51d45069f5e1d66
+<references/>
