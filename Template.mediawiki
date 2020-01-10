@@ -23,3 +23,5 @@ The objective of this journal
 <references/>
 
 [[Category:BCH420-2020_Journal]]
+
+{{CC-BY}}
