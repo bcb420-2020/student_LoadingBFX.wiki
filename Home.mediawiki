@@ -11,7 +11,7 @@ __TOC__
 * '''Year''': 4th Year
 * '''Majors''': Bioinformatics, Biology, and Computer Science
 * '''Github Handle''': LoadingBFX
-* '''Course Repo''': [[link | https://github.com/bcb420-2020/student_LoadingBFX]]
+* '''Course Repo''': [[ Fanxing's Course repo| https://github.com/bcb420-2020/student_LoadingBFX]]
 * '''E-mail''': fanxing.bu@mail.utoronto.ca
 
 == Journal Entries ==
