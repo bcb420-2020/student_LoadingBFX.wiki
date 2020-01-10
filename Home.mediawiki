@@ -1,0 +1,22 @@
+Welcome to the student_LoadingBFX wiki!
+
+{{Vspace}}
+
+__TOC__
+
+{{Vspace}}
+
+== My Info ==
+* '''Name''': Fanxing Bu
+* '''Year''': 4th Year
+* '''Majors''': Bioinformatics, Biology, and Computer Science
+* '''Github Handle''': LoadingBFX
+* '''Course Repo''': [[link | https://github.com/bcb420-2020/student_LoadingBFX]]
+* '''E-mail''': fanxing.bu@mail.utoronto.ca
+
+== Journal Entries ==
+* [[Journal Entry Template | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template]]
+* [[ Journal Entry 1 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Plagiarism]] - Plagiarism
+* [[ Journal Entry 2 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Docker_setup]] - Docker Set up
+
+== Insights ==
