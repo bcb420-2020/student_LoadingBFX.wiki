@@ -16,7 +16,7 @@ __TOC__
 
 == Journal Entries ==
 * [[Journal Entry Template | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Template]]
-* [[ Journal Entry 1 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Plagiarism]] - Plagiarism
-* [[ Journal Entry 2 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Docker_setup]] - Docker Set up
+* [[ Journal Entry 1 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/1.Plagiarism]] - Plagiarism
+* [[ Journal Entry 2 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/2.Docker_setup]] - Docker Set up
 
 == Insights ==
