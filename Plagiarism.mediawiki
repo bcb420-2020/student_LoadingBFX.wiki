@@ -1,0 +1,25 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Plagiarism =
+
+<div>
+Time estimated: 30 minutes, Time taken: 30 minutes<br>
+Date Started: 2020-01-09<br>
+Date Completed: 2020-01-09
+</div>
+
+
+; Objective 
+: Understand the Full Disclosure Policy to avoid plagiarism and academic offenses. Learn proper citation formats for the journal and Web content.
+
+== Progress ==
+
+== Conclusion and outlook ==
+
+= Notes and References =
+
+<references/>
+
+[[Category:BCH420-2020_Journal]]
