@@ -5,21 +5,67 @@ __TOC__
 = Plagiarism =
 
 <div>
-Time estimated: 30 minutes, Time taken: 30 minutes<br>
-Date Started: 2020-01-09<br>
-Date Completed: 2020-01-09
+Time estimated: 30 minutes, Time taken: 28 minutes<br>
+Date Started: 2020-01-10<br>
+Date Completed: 2020-01-10
 </div>
 
 
 ; Objective 
-: Understand the Full Disclosure Policy to avoid plagiarism and academic offenses. Learn proper citation formats for the journal and Web content.
+: Understand the Full Disclosure Policy to avoid plagiarism and academic offenses. 
+: Learn proper citation formats for the journal and Web content.
 
 == Progress ==
+; How to reference
+* To embed citations in the informal writing, contextualize your attributions with some specific phrases which listed in [[Chapter 5 Plagiarism and academic integrity | https://bcb420-2020.github.io/General_course_prep/plagiarism.html ]]<ref>Steipe, B. (2019, January 15). Plagiarism and academic integrity. http://steipe.biochemistry.utoronto.ca/abc/index.php/ABC-Plagiarism.</ref>
+      
+      "inspired by...",
+      "based on...",
+      "according to ...",
+      "following ...",
+      "see also ...",
+      etc. as appropriate.
+
+* In this course, be cautious with the following points:
+** Use &lt;ref> text &lt;/ref> tag on wiki.
+** Put citations into code comments.
+** Not only cite the URL of the image but also the author and context.
+** Copied code must be cited with link and author.
+** Use the APA citation format
+
+; When and what to reference
+* Since full disclosure policy applied for this course, regardless of "common knowledge", everything that is not completely done by yourself must be referenced.
+
+; Reusing previous material
+* The work which is completely done by yourself must also be referenced if you have already submitted it for a different course elsewhere, or for a different assessment in the same course.
+
+; Adjusting results
+Be honest with the result of your work, '''DO NOT''' change the output by hand!
+
+; Tasks
+1. a procedure in the methods section of a journal article, as you would cite it in a technical report;
+
+   <ref>the information of the reference you used</ref>
+
+2. a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code;
+
+<source lang="R">
+# This code using igraph to show vertice is from the anwser of emilliman5 published at
+#https://stackoverflow.com/questions/49392797/r-igraph-output-vertice-is-not-shown
+pdf("withMargin.pdf")
+par(mar=c(9,9,9,9))
+plot(g, margin=-0.5)
+dev.off()
+</source>
+
+3. some contents from a classmate's journal that you incorporate into your own journal.
+
+   The format of this journal is inspired by Bihan Zhu's Journal template.
 
 == Conclusion and outlook ==
+Plagiarism and Academic Integrity should be the first class of students forever. Anything about Plagiarism is serious! Reference everything which should be referenced. '''DO NOT BE LAZY OR HAVE FLUKE MIND!'''
 
 = Notes and References =
+Since I have taken BCH441 and done the same learning unit before, this journal adapted from my first journal for BCH441.<ref>http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Fanxing_Bu/Journal#1.1_Plagiarism_And_Academic_Integrity.5B77.5D</ref>
 
 <references/>
-
-[[Category:BCH420-2020_Journal]]
