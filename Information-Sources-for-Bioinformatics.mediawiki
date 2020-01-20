@@ -1,0 +1,46 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Information Sources for Bioinformatics =
+
+<div>
+Time estimated: 30 minutes, Time taken: 28 minutes<br>
+Date Started: 2020-01-19<br>
+Date Completed: 2020-01-19
+</div>
+
+
+; Objective : 
+Learn useful information sources and databases for bioinformatics
+
+== Progress ==
+; Contents
+* Data management and modeling are two fundamental tasks of bioinformatics.
+* Bioinformatics helps to understand the biological concepts behind the data.
+** "Data does not explain itself", bioinformatics can translate data into progress.
+** We need to focus on the objectives instead of the methodology.
+* Outdated information has much inertia is a problem of the sources of information.
+** Improve the critical reading skills to able to understand which articles are useful and professional
+* Some useful sources:
+** [http://bioinformatics.ca Bioinformatics.ca]
+** [http://iscb.org ISCB]
+** [https://academic.oup.com/nar Nucleic Acids Research Journal (NAR)]
+** BMC Bioinformatics
+** PLoS Computational Biology
+
+; Task
+* Journals
+** The current database volume and Web service volume of the Journal Nucleic Acids Research is 47 as of 10 October 2019.
+** I found a very interesting article about the sncRNA repository [https://academic.oup.com/nar/article/47/9/4431/5425345?searchresult=1 The sncRNA Zoo: a repository for circulating small noncoding RNAs in animals]. The author used the tool miRMaster to compare the distribution and composition of small RNA across species. This is helpful to understand the sncRNA and further researches.
+* Forums
+** [http://stackoverflow.com/questions/tagged/r Stack Overflow]: a very useful platform for the programmer. We can find the answers for any problems we may meet at the programming process.
+** [https://stat.ethz.ch/mailman/listinfo/r-help R-help]: a specific platform for R programming language, we can get the help for all R related questions.
+** [http://www.biostars.org/ BioStars] is a kind of [https://www.reddit.com/r/bioinformatics/ Reddit] which focus on biology questions.
+
+== Conclusion and outlook ==
+With the developing of the internet, getting information has been not the most difficult part, but how to find useful information from the huge volume of information. Improve the skill to find valuable information.
+
+= Notes and References =
+<ref>Steipe, B. (2019, September 14). Information Sources for Bioinformatics http://steipe.biochemistry.utoronto.ca/abc/index.php/BIN-Info_sources.</ref>
+<references/>
