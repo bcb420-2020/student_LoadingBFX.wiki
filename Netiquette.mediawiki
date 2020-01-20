@@ -1,0 +1,42 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Netiquette =
+
+<div>
+Time estimated: 20 minutes, Time taken: 18 minutes<br>
+Date Started: 2020-01-19<br>
+Date Completed: 2020-01-19
+</div>
+
+
+; Objective : 
+Learn how to effectively and professionally communicate on the Internet
+
+== Progress ==
+; Some Basic Rule of Netiquette
+* Be kind.
+* Before using reply, please check if your message will be sent to a single recipient or the entire mail list.
+* Always use the subject line to make sure on the same page.
+* Avoid hijack threads.
+** Don't ask the new question under the old thread.
+* Follow the discussion.
+** Before asking a new question, make sure it has not been answered before.
+* Describe problems clearly.
+* Avoid screenshots.
+** it is hard to reproduce the problem.
+** instead of the screenshot of errors, copy/pasting code and text is better.
+* When you ask a question, show what you have done on this question.
+* Use mixed case and write full words.
+** Don't be lazy to use the short-expression.
+* Don't Troll.
+* No need to directly address someone.
+* Give feedback of the answer.
+
+== Conclusion and outlook ==
+Netiquette (Network Etiquette) is very important for effective and professional communication on the Internet. Follow Network Etiquette can help to quickly get useful responses.
+
+= Notes and References =
+<ref>Steipe, B. (2017, Auguest 17). Netiquette - (Network Etiquette) http://steipe.biochemistry.utoronto.ca/abc/index.php/FND-Netiquette</ref>
+<references/>
