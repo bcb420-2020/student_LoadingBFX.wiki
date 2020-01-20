@@ -1,0 +1,58 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Technical Questions =
+
+<div>
+Time estimated: 20 minutes, Time taken: 22 minutes<br>
+Date Started: 2020-01-19<br>
+Date Completed: 2020-01-19
+</div>
+
+
+; Objective : 
+Learn effective strategies for asking technical questions
+
+== Progress ==
+; Mailing List of R 
+Ask the question at the most related mailing list can help you get the responses quickly.
+
+* Bioconductor: more specifical about bioinformatics
+
+* R-help: for people who don’t care about programming, but solve the questions
+
+* R-package-devel: for R package developers  
+
+* R-devel: about R development and programming
+
+; Indicate the operating system 
+The OS very matters, include your OS and version. There different lists for different platform such as :
+* R-sig-Mac for Mac OS
+* R-sig-Debian for Debian/Ubuntu
+* R-sig-Fedora for Fedora/Redhat
+
+
+;  Minimal, Reproducible Example
+* Minimal
+** Before you ask a question, try to solve it by yourself
+** Try to use help.search() and apropos() to find the function which may be helpful for you
+** Try "?" to get more information about the function or package that you want to use.
+**  Restart from scratch
+** Divide and conquer 
+
+* Reproducible
+* You can get better help if your question is easier to be understated and reproduced.
+* Show what you have done before and what you want.
+** " I tried ... but not work "
+** " I want to get ..., but some unexpected thing happened " 
+* Use text instead of a screenshot,  so others can easily reproduce your problem.
+
+== Conclusion and outlook ==
+
+How to ask a technical question is a skill. You should know when and where to ask your questions can get efficient responses. Before you ask a question, try to solve it by yourself with the built-in help system and some approaches like Google Search. It makes sure that you have basic background of this question and this question has not been solved before. Give more details, so that others can easily reproduce your work. Remember the people who help you are volunteers, they use their own time for your concerns.
+
+= Notes and References =
+<ref>Steipe, B. (2017, September 11). Technical Questions
+http://steipe.biochemistry.utoronto.ca/abc/index.php/FND-Technical_questions.</ref>
+<references/>
