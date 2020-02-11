@@ -27,4 +27,6 @@ __TOC__
 * [[ Journal Entry 6 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/R Review]] - R Review
 === Week 4===
 * [[ Journal Entry 7 | https://htmlpreview.github.io/?https://github.com/bcb420-2020/student_LoadingBFX/blob/master/Assigment1.html]] - Assignment 1
+=== Week 5===
+* [[ Journal Entry 8 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Homework 1]] - Homework 1
 == Insights ==
