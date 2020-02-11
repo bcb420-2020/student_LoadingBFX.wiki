@@ -5,29 +5,30 @@ __TOC__
 = Homework 1 =
 
 <div>
-Time estimated: 60 minutes, Time taken: 60 minutes<br>
+Time estimated: 60 minutes, Time taken: 57 minutes<br>
 Date Started: 2020-02-10<br>
-Date Completed: 2020-02-10
+Date Completed: 2020-02-11
 </div>
 
 == The Cancer Genome Atlas Program (TCGA) ==
 # '''What sort of data is it? What sort of information does it offer us?'''
-#* The Cancer Genome Atlas (TCGA) is a cancer genomics program that molecularly characterized over 20,000 primary cancer and matched normal samples spanning 33 cancer types. The data can improve our ability to diagnose, treat, and prevent cancer.
+#* The Cancer Genome Atlas (TCGA) is a cancer genomics program that molecularly characterized over 20,000 primary cancer and matched normal samples spanning 33 cancer types. The data shows aggregated mutation information and matched tumor/normal alignments, which can improve our ability to diagnose, treat, and prevent cancer.
 
 # '''When and where was published?'''
-#* The program began in 2006
+#* The program began in 2006，The first paper published on Nature on 04 September 2008:[https://www.nature.com/articles/nature07385 Comprehensive genomic characterization defines human glioblastoma genes and core pathwaysExit Disclaimer Nature. 2008;455(7216):1061-1068. doi:10.1038/nature07385 2011]
 
 #'''Is this annotation set updated regularly or is it a static source?'''
 #* Yes, it updated regularly. The last release date is January 16, 2020
 
 #'''Where can I find this data?'''
-#* We can access the data through the [https://portal.gdc.cancer.gov/ Genomic Data Commons Data Portal]
+#* We can access the data through the [https://portal.gdc.cancer.gov/ Genomic Data Commons Data Portal]. Also, we can use Data Submission Portal and GDC Application Programming Interface (API).
 
 #'''How is the data formatted and released? Does it exist in some sort of standard file format?'''
 #* There are two file formats: [https://docs.gdc.cancer.gov/Data/File_Formats/MAF_Format/ MAF] and [https://docs.gdc.cancer.gov/Data/File_Formats/VCF_Format/ VCF]
-#* Mutation Annotation Format (MAF) is a tab-delimited text file with aggregated mutation information from VCF Files and are generated on a project-level.
 
-#* The GDC DNA-Seq somatic variant-calling pipeline compares a set of matched tumor/normal alignments and produces a VCF file. 
+#* Mutation Annotation Format (MAF) includes aggregated mutation information from VCF Files, which is a tab-delimited text file and generated on a project-level.
+
+#* VCF file shows the comparing of a set of matched tumor/normal alignments and produces a VCF file. 
 
 #''' What identifiers are associated with these annotations?'''
 #* HUGO gene symbol, Ensembl stable ID, RefSeq gene ID and etc.
