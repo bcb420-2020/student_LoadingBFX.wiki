@@ -1,0 +1,19 @@
+{{Vspace}}
+__TOC__
+{{Vspace}}
+
+= Homework 2=
+
+<div>
+Time estimated: 60 minutes, Time taken: 60 minutes<br>
+Date Started: 2020-02-25<br>
+Date Completed: 2020-02-25
+</div>
+
+
+; Objective : 
+The objective of this journal
+
+== Progress ==
+
+== Conclusion and outlook ==
