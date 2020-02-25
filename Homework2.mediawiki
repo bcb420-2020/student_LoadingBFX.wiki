@@ -2,7 +2,7 @@
 __TOC__
 {{Vspace}}
 
-= Homework 2=
+= Homework 2: g:Profiler=
 
 <div>
 Time estimated: 60 minutes, Time taken: 26 minutes<br>
