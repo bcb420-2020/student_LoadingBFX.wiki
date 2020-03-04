@@ -31,4 +31,6 @@ __TOC__
 * [[ Journal Entry 8 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Homework1]] - Homework 1
 === Week 6===
 * [[ Journal Entry 9 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Homework2]] - Homework 2
+=== Week 7===
+* [[ Journal Entry 10 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Assignment2]] - Assignment  2
 == Insights ==
