@@ -16,14 +16,23 @@ Comparing mesenchymal and immunoreactive ovarian cancer subtypes with a given ra
 
 == Progress ==
 * Register and Download GSEA app (GSEA v4.0.3 Mac App) from https://www.gsea-msigdb.org/gsea/
-* Download the [mesenchymal vs immuno rank file | https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]
-* [ baderlab geneset | http://download.baderlab.org/EM_Genesets/] 
-
+* Download the [[mesenchymal vs immuno rank file | https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]]
+* Download the geneset[[ baderlab geneset | http://download.baderlab.org/EM_Genesets/]], which contains GO biological process, no IEA and pathways (Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt.txt).
+* maximum geneset size of 200
+* minimum geneset size of 15
+* rest parameters as default
 
 == Conclusion and outlook ==
+; 1. Explain the reasons for using each of the above parameters.
+* geneset size: set threshold for geneset. we want the genesets which have enough context but not too broad. 
+* The suggestion from the GSEA User guide, we need geneset permutation since less than 7 samples in any phenotype.
+* we only want to know what biological processes the genes are most likely related to.
+
+; 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+* What is its pvalue, ES, NES and FDR associated with it.
+* How many genes in its leading edge?
+* What is the top gene associated with this geneset.
 
 = Notes and References =
 
 <references/>
-
-[[Category:BCH420-2020_Journal]]
