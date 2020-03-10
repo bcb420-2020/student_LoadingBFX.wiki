@@ -29,9 +29,16 @@ Comparing mesenchymal and immunoreactive ovarian cancer subtypes with a given ra
 * we only want to know what biological processes the genes are most likely related to.
 
 ; 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+* top gene set for each sub type: 
+** Mesenchymal: REGULATION OF CELLULAR RESPONSE TO GROWTH FACTOR STIMULUS
+** Immunoreactive: MITOCHONDRIAL TRANSLATIONAL ELONGATION
 * What is its pvalue, ES, NES and FDR associated with it.
+** Mesenchymal: Nominal p-value = 0.0, FWER p-Value = 0.0, ES = 0.7587766, NES = 2.2780604, FDR = 0.0
+** Immunoreactive: Nominal p-value = 0.0, FWER p-Value = 0.0, ES = -0.74996537, NES = -2.6273098, FDR = 0.0
 * How many genes in its leading edge?
 * What is the top gene associated with this geneset.
+** MRPS35
+** FBN1
 
 = Notes and References =
 
