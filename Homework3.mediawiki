@@ -17,7 +17,7 @@ Comparing mesenchymal and immunoreactive ovarian cancer subtypes with a given ra
 == Progress ==
 * Register and Download GSEA app (GSEA v4.0.3 Mac App) from https://www.gsea-msigdb.org/gsea/
 * Download the [[mesenchymal vs immuno rank file | https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]]
-* Download the geneset[[ baderlab geneset | http://download.baderlab.org/EM_Genesets/]], which contains GO biological process, no IEA and pathways (Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt.txt).
+* Download the geneset [[ baderlab geneset | http://download.baderlab.org/EM_Genesets/]], which contains GO biological process, no IEA and pathways (Human_GOBP_AllPathways_no_GO_iea_February_01_2020_symbol.gmt.txt).
 * maximum geneset size of 200
 * minimum geneset size of 15
 * rest parameters as default
