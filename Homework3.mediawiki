@@ -36,10 +36,12 @@ Comparing mesenchymal and immunoreactive ovarian cancer subtypes with a given ra
 ** Mesenchymal: Nominal p-value = 0.0, FWER p-Value = 0.0, ES = 0.7587766, NES = 2.2780604, FDR = 0.0
 ** Immunoreactive: Nominal p-value = 0.0, FWER p-Value = 0.0, ES = -0.74996537, NES = -2.6273098, FDR = 0.0
 * How many genes in its leading edge?
+** Mesenchymal: 127
+** Immunoreactive: 87
 * What is the top gene associated with this geneset.
-** MRPS35
-** FBN1
+** Mesenchymal: MRPS35
+** Immunoreactive: FBN1
 
 = Notes and References =
-
+Subramanian et al. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. PNAS. 102(43): 15545-15550.
 <references/>
