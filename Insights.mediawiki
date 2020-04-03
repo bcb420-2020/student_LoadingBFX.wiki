@@ -1,0 +1,86 @@
+=Fanxing's <b>Insights!</b>=
+<b>Insights!</b> page for BCB420
+
+__TOC__
+
+==R vs Python==
+Python and R are both open open-source programming languages. Compared with R, Python is more general. Usually, R is used for statistical analysis, this leads to a unique feature of R that it can take multiple inputs. Multiple inputs do not mean there are multiple parameters but mean there are many values for one parameter that have been inputted to function at once time. While in Python, we need a for loop to iteratively call a function to process the inputs.
+=== 1. Function c() ===
+Perhaps, c() is the shortest function in R language, but, for sure, it is the most useful one! If we only take about c() itself, it is just a function that helps the user to combine values into a Vector or List. But, if we focus on the script or package, c() will always be the indispensable part. Actually c() is a miniature of the idea of R language. In R, usually, we need to process multiple inputs such as multiple sequences, attributes, and etc. which require us to map the inputs to the function. In Python, we need a function map() or a for loop to deal with the multiple inputs. But in R, we can simply combine the inputs to a vector or list and R will map them to the function which is many conveniences!
+=== 2. Subsetting ===
+in basicSetup, subsettingPractice.R, Dr. Steipe used the following script for subsetting.
+<source lang="rsplus">
+dict <- c("fish", "bird", "beast", "bug", "spider", "crab", "centipede")
+names(dict) <- c(2 * (0:5), 100)
+#... to populate the >>type<< column:
+dat$type <- dict[as.character(dat$legs)]
+</source>
+In python, we have two different ways to do this: 2D-array and Dictionary. No matter which way we use, it is a little bit more complicacy than R. In R we used Object "named vector", basically it is very similar to the Dictionary Object in Python but more convenience. We can use the name to retrieve we wanted elements in the vector. Another example is the genetic code. In R, we can simply generate a genetic code table with named vector. But in Python, we may need a 2D-array
+<source lang=r>
+> x <- c("M", "*")
+> names(x) <- c("ATG", "TAA")
+> x
+ATG TAA 
+"M" "*
+</source>
+=== 3. Data Frame vs 2D array  ===
+The data frame is another very useful object in R. compared with the named vector, It can deal with the more complex data.
+<source lang=r>
+dat <- data.frame(name = sample(LETTERS, N, replace = TRUE),
+                  legs = sample(c(2 * (0:5), 100), N, replace = TRUE),
+                  type = character(N),
+                  matrix(rnorm(5 * N), ncol = 5),
+                  stringsAsFactors=FALSE)
+
+
+> dat$legs[1:3]
+[1] 100   2   4
+</source>
+There are many functions to view, maintain and update data frame Object.  We can easily know the number of rows, columns with nrow() and ncol(), access the values of rows/columns with the row/column name. The data frame also can be used directly to plot. But for the 2D array in Python, we need to pay more attention to the index of each element to access, maintain or update the data.
+<source lang=python>
+from array import *
+
+T = [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13,14, 15, 16]]
+for r in T:
+    for c in r:
+        print(c,end = " ")
+    print()
+
+# out put
+1 2 3 4 
+5 6 7 8 
+9 10 11 12 
+13 14 15 16 
+</source>
+
+=== 4. String vs Character ===
+Actually, there is no Object String in R. It is only a special case for character Object. In Python, we usually play with String based on the index. But it is not working in R. Although there are some packages provide functions to process the string in a Python way, mostly we convert the string to a vector of characters. As I mentioned before, I think one of the features for R is using multiple inputs. In the beginning, I feel very uncomfortable with it, but when I trying to program in R way and think in R way. Everything becomes easy and happy.
+<source lang=r>
+> a <- "Hello World!"
+> a[1]
+[1] "Hello World!"
+> length(a)
+[1] 1
+> nchar(a)
+[1] 12
+> class(a)
+[1] "character"
+b <- unlist(strsplit(a, split=""))
+> b[1]
+[1] "H"
+> nchar(b)
+ [1] 1 1 1 1 1 1 1 1 1 1 1 1
+> length(b)
+[1] 12
+</source>
+
+== Docker  ==
+Docker can make sure the environments for each member are consistent. This is my first time to use docker. I am not sure how to use it normally, but for this course, I found we can launch R studio by docker with the following command. <br>
+docker run -e PASSWORD=1234 --rm -p 8787:8787 -v /Users/bfx/Documents/BCB420:/home/rstudio/docker_bcb420 risserlin/bcb420-base-image
+<br>
+it will open a web version Rstudio and also forward the folder to the local folder.
+
+== Mitochondria and immune system  ==
+"RLR-mediated antiviral innate immunity requires oxidative phosphorylation activity", published at 2017, said mitochondria is a platform for antiviral innate immunity and antiviral innate immunity requires oxidative phosphorylation (OXPHOS) activity. So the upregulate of the immune system may also increase the activity of the process  related to mitochondria.
+
+{{Vspace}}
