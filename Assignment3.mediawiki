@@ -5,9 +5,9 @@ __TOC__
 = Assignment 2 =
 
 <div>
-Time estimated: 48 h, Time taken: 52 h<br>
-Date Started: 2020-02-29<br>
-Date Completed: 2020-03-03
+Time estimated: 48 h, Time taken: 45 h<br>
+Date Started: 2020-03-29<br>
+Date Completed: 2020-04-02
 </div>
 
 
