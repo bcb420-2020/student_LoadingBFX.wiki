@@ -38,3 +38,4 @@ __TOC__
 === Week 9===
 * [[ Journal Entry 12 | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Assignment3]] - Assignment 3
 == Insights ==
+* [[Insights | https://github.com/bcb420-2020/student_LoadingBFX/wiki/Insights]]
